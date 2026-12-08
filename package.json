@@ -1,0 +1,29 @@
+{
+  "name": "portable-computer-agent-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OS-independent computer-agent runtime with replaceable environment and model adapters.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunwar-vikrant/portable-computer-agent-poc.git"
+  },
+  "homepage": "https://github.com/kunwar-vikrant/portable-computer-agent-poc#readme",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "agent": "node src/cli.ts",
+    "smoke:gemma": "node src/smoke-gemma.ts",
+    "smoke:browser": "node work/browser-driver-regression.ts"
+  },
+  "dependencies": {
+    "playwright-core": "^1.62.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "typescript": "^7.0.2"
+  }
+}
